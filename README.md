@@ -26,7 +26,7 @@ Proyek analisis **Responsible AI** untuk mendeteksi dan memitigasi bias gender p
 
 ## Cara Menjalankan Secara Lokal
 ```bash
-git clone [https://github.com/](https://github.com/)<username>/recruitment-bias-mitigation.git
+git clone https://github.com/dhoengineer/recruitment-bias-mitigation.git
 cd recruitment-bias-mitigation
 pip install -r requirements.txt
 jupyter notebook bias_detection_mitigation.ipynb
